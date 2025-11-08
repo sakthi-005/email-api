@@ -1,0 +1,13 @@
+# Dependencies
+node_modules/
+
+# Environment files
+.env
+
+# Serverless build output
+.serverless/
+
+# Cache and logs
+_pycache_/
+*.log
+*.pyc
